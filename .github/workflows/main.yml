@@ -1,0 +1,16 @@
+name:frist workflow 
+on:
+  push:
+    branches:
+        --main 
+jobs:
+  example_job:
+    runs_on:ubuntu_latest
+    steps:
+    --name:print a welcom message 
+      run:echo "welcom to our frist github actions workflow"
+
+    --name:checkout repository
+      uses:action/chekout@v4.2.2
+    --name:list repository files 
+      run:ls-la
